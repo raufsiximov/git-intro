@@ -1,1 +1,1 @@
-Message from feature branch - conflict version
+Message from main branch
